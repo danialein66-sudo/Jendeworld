@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دایرةالمعارف رسمی جنده‌ورلد | Jandeh-World Codex</title>
+    <style>
+        :root {
+            --bg: #0b0b0b;
+            --card: #161616;
+            --gold: #ffd700;
+            --purple: #a855f7;
+            --text: #e5e5e5;
+            --muted: #a1a1aa;
+            --border: #27272a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(11, 11, 11, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            padding: 1rem 1.5rem;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        /* Hero */
+        header {
+            text-align: center;
+            padding: 5rem 1.5rem 4rem;
+            background: linear-gradient(to bottom, #0b0b0b, #111);
+        }
+
+        header h1 {
+            font-size: clamp(2.2rem, 6vw, 3.5rem);
+            color: var(--gold);
+            margin-bottom: 1rem;
+            text-shadow: 0 0 40px rgba(255, 215, 0, 0.2);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        section {
+            margin-bottom: 5rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--purple);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        h2::before {
+            content: '';
+            width: 6px;
+            height: 28px;
+            background: var(--gold);
+            border-radius: 4px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1.75rem;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .card h3 {
+            color: var(--gold);
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card .subtitle {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .card p {
+            color: #d4d4d8;
+            font-size: 0.95rem;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding-right: 2rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--purple);
+            border-radius: 3px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            right: -2.35rem;
+            top: 6px;
+            width: 14px;
+            height: 14px;
+            background: var(--gold);
+            border-radius: 50%;
+            border: 3px solid var(--bg);
+        }
+
+        .timeline-item h4 {
+            color: var(--gold);
+            font-size: 1.15rem;
+            margin-bottom: 0.4rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        footer span {
+            color: var(--gold);
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">Jandeh-World</div>
+        <ul class="nav-links">
+            <li><a href="#home">خانه</a></li>
+            <li><a href="#queens">ملکه‌ها</a></li>
+            <li><a href="#nations">کشورها</a></li>
+            <li><a href="#history">تاریخ</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header id="home">
+    <h1>دایرةالمعارف رسمی جنده‌ورلد</h1>
+    <p>مرجع جامع جغرافیای سیاسی، تاریخ و قدرت‌های الهی کائنات</p>
+</header>
+
+<main>
+    <!-- معرفی -->
+    <section>
+        <h2>معرفی کائنات</h2>
+        <p style="font-size: 1.1rem; color: var(--muted); max-width: 800px;">
+            جنده‌ورلد جهانی است که بر پایه‌ی قدرت‌های الهی و توازن شکننده میان ۴ ملکه‌ی اصلی خلق شده است. 
+            این جهان پس از ۱۲ میلیارد سال سلطه‌ی تاریکِ صدیقه، اکنون میان هژمونی مذهبی ممه‌باوران در شرق 
+            و فمینیسم نظامی-سکولار هرزه‌تانیا در غرب تقسیم شده است.
+        </p>
+    </section>
+
+    <!-- ملکه‌ها -->
+    <section id="queens">
+        <h2>سلطنت الهی: ملکه‌ها</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>ملکه آفت‌الزمان</h3>
+                <span class="subtitle">حاکم هرزه‌تانیا و کیرستان | قاضی ارواح</span>
+                <p>قدرت: نظامی‌گری مطلق، کنترل تجارت جهانی، سازمان سایه</p>
+            </div>
+            <div class="card">
+                <h3>ملکه سکینه‌الکبری</h3>
+                <span class="subtitle">حاکم ممه‌کبیر | مادر جهان</span>
+                <p>قدرت: امنیت غذایی، زایش، شعله مقدس</p>
+            </div>
+            <div class="card">
+                <h3>ملکه بلغیص</h3>
+                <span class="subtitle">حاکم کونزمبورگ | استاد ماتریکس روح</span>
+                <p>قدرت: دانش، هوش مصنوعی، بیولوژی، کدهای نانو</p>
+            </div>
+            <div class="card">
+                <h3>ملکه صدیقه</h3>
+                <span class="subtitle">حاکم کصصتان | دیکتاتور عن‌محور</span>
+                <p>قدرت: ارتش زامبی‌ها، بمب عنتوم، تهدید بالقوه</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- کشورها -->
+    <section id="nations">
+        <h2>امپراتوری‌ها و قلمروها</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🟡 ممه‌کبیر</h3>
+                <p>پایتخت: ممه‌شاه<br>جمعیت: ۳.۵ میلیارد<br>قطب امنیت غذایی جهان</p>
+            </div>
+            <div class="card">
+                <h3>⚫️ هرزه‌تانیا</h3>
+                <p>پایتخت: دزدکه<br>جمعیت: ۱ میلیارد<br>قدرتمندترین نیروی نظامی</p>
+            </div>
+            <div class="card">
+                <h3>🟢 کونزمبورگ</h3>
+                <p>پایتخت: تاقالستان<br>جمعیت: ۹۰۰ میلیون<br>قطب علم و فناوری</p>
+            </div>
+            <div class="card">
+                <h3>🔵 ساکلند</h3>
+                <p>پایتخت: ساک‌هاب<br>جمعیت: ۷۴۰ میلیون<br>قلب پولی جهان</p>
+            </div>
+            <div class="card">
+                <h3>🟤 کصصتان</h3>
+                <p>پایتخت: عنونه<br>جمعیت: ۱.۵ میلیارد<br>دیکتاتوری عن‌محور</p>
+            </div>
+            <div class="card">
+                <h3>🟣 کیرستان</h3>
+                <p>پایتخت: جق‌سیتی<br>جمعیت: ۵۰۰ میلیون<br>قلمرو وابسته به آفت</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- تاریخ -->
+    <section id="history">
+        <h2>کرونولوژی تاریخ کائنات</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>فصل ۱ — عصر نزول المپ</h4>
+                <p>مدت: ۵٬۰۰۰ سال • نزول ۴ ملکه و تقسیم اولیه سرزمین‌ها</p>
+            </div>
+            <div class="timeline-item">
+                <h4>فصل ۲ — عصر سلطه مطلق صدیقه</h4>
+                <p>مدت: ۱۲ میلیارد سال • دوران سیاه ترس جهانی</p>
+            </div>
+            <div class="timeline-item">
+                <h4>فصل ۵ — جنگ‌های کیریبی</h4>
+                <p>مدت: ۲ میلیون سال • جدایی کیرستان و تثبیت دو بلوک</p>
+            </div>
+            <div class="timeline-item">
+                <h4>فصل ۱۰ — عصر خفقان دریایی (فعلی)</h4>
+                <p>۱۰۰ سال اخیر • خیانت امیر، انقضای کدهای نانو، محاصره تنگه کص</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© ۲۰۲۶ <span>دایرةالمعارف رسمی جنده‌ورلد</span> • تمام حقوق تحت نظارت سازمان سایه محفوظ است</p>
+</footer>
+
+</body>
+  </html>
