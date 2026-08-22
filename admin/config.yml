@@ -1,0 +1,43 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+locale: "fa"
+
+collections:
+  - name: "pages"
+    label: "صفحات اصلی"
+    files:
+      - name: "home"
+        label: "صفحه اصلی"
+        file: "index.html"
+        fields:
+          - { label: "عنوان سایت", name: "title", widget: "string" }
+          - { label: "توضیحات هدر", name: "description", widget: "text" }
+
+  - name: "queens"
+    label: "ملکه‌ها"
+    folder: "content/queens"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "نام ملکه", name: "title", widget: "string" }
+      - { label: "عنوان فرعی", name: "subtitle", widget: "string" }
+      - { label: "قدرت‌ها", name: "powers", widget: "text" }
+      - { label: "ظاهر", name: "appearance", widget: "text" }
+      - { label: "عکس", name: "image", widget: "image", required: false }
+
+  - name: "nations"
+    label: "کشورها"
+    folder: "content/nations"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "نام کشور", name: "title", widget: "string" }
+      - { label: "پایتخت", name: "capital", widget: "string" }
+      - { label: "جمعیت", name: "population", widget: "string" }
+      - { label: "توضیحات", name: "description", widget: "text" }
+      - { label: "عکس", name: "image", widget: "image", required: false }
